@@ -2,7 +2,6 @@
 
 A full-featured personal finance tracker web application built with React, TypeScript, and Tailwind CSS. Track your income, expenses, and budgets with a premium, dark-themed interface.
 
-![Ledger App Preview](https://via.placeholder.com/1200x600/0F172A/10B981?text=Ledger+Personal+Finance+Tracker)
 
 ## ✨ Features
 
@@ -28,8 +27,8 @@ A full-featured personal finance tracker web application built with React, TypeS
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/ledger-app.git
-   cd ledger-app
+   git clone https://github.com/neelwankhade007-rgb/ledger-finance-tracker.git
+   cd ledger-finance-tracker
    ```
 
 2. **Install dependencies**:
@@ -65,6 +64,3 @@ A full-featured personal finance tracker web application built with React, TypeS
 
 Ledger is a **client-side only** application. Your financial data never leaves your browser. It is stored securely in your browser's `localStorage`. For production use, remember to regularly export your data for backups.
 
-## 📄 License
-
-This project is licensed under the MIT License.
